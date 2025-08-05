@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: 20px auto;
+    }
+    td {
+      padding: 8px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    input[type="file"],
+    select {
+      width: 100%;
+    }
+    .center {
+      text-align: center;
+    }
+    .submit-btn {
+      width: 100px;
+      padding: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <table border="1">
+      <tr>
+        <th colspan="6" class="center"><h3>Registration Form</h3></th>
+      </tr>
+
+      <tr>
+        <td>Student Name</td>
+        <td><input type="text" placeholder="First Name"></td>
+        <td><input type="text" placeholder="Middle Name"></td>
+        <td><input type="text" placeholder="Last Name"></td>
+      </tr>
+
+      <tr>
+        <td>Father's Name</td>
+        <td><input type="text" placeholder="Enter your father's name"></td>
+        <td>Mother's Name</td>
+        <td><input type="text" placeholder="Enter your mother's name"></td>
+      </tr>
+
+      <tr>
+        <td>Date of Birth</td>
+        <td><input type="date"></td>
+        <td>Gender</td>
+        <td>
+          <input type="radio" name="gender" value="Male"> Male
+          <input type="radio" name="gender" value="Female"> Female
+        </td>
+      </tr>
+
+      <tr>
+        <td>Category</td>
+        <td>
+          <input type="radio" name="category" value="Gen"> Gen
+          <input type="radio" name="category" value="OBC"> OBC
+          <input type="radio" name="category" value="SC/ST"> SC/ST
+        </td>
+        <td>Handicapped</td>
+        <td>
+          <input type="radio" name="handicapped" value="Yes"> Yes
+          <input type="radio" name="handicapped" value="No"> No
+        </td>
+      </tr>
+
+      <tr>
+        <td>Ex-Serviceman</td>
+        <td>
+          <input type="radio" name="exserviceman" value="Yes"> Yes
+          <input type="radio" name="exserviceman" value="No"> No
+        </td>
+        <td>EWS</td>
+        <td>
+          <input type="radio" name="ews" value="Yes"> Yes
+          <input type="radio" name="ews" value="No"> No
+        </td>
+      </tr>
+
+      <tr>
+        <td>Email ID</td>
+        <td><input type="email"></td>
+        <td>Mobile No.</td>
+        <td><input type="text"></td>
+      </tr>
+
+      <tr>
+        <td>State</td>
+        <td>
+          <select>
+            <option>Select any One</option>
+            <option>State 1</option>
+            <option>State 2</option>
+          </select>
+        </td>
+        <td>City</td>
+        <td>
+          <select>
+            <option>Select any One</option>
+            <option>City 1</option>
+            <option>City 2</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Upload Photo</td>
+        <td><input type="file"></td>
+        <td>Upload Signature</td>
+        <td><input type="file"></td>
+      </tr>
+
+      <tr>
+        <td colspan="6" class="center">
+          <input class="submit-btn" type="submit" value="Submit">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
